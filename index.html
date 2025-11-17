@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portafolio - Ricardo Litardo</title>
+  </head>
+  <body>
+    <!-- ENCABEZADO -->
+    <header>
+      <h1>Litardo Smith Ricardo Maximiliano</h1>
+      <p>
+        Estudiante de Ingeniería en Sistemas — Amante de la tecnología y
+        videojuegos
+      </p>
+      <img src="images/foto.jpg" alt="Mi foto o avatar" width="180" />
+    </header>
+
+    <!-- MENÚ -->
+    <nav>
+      <a href="#sobremi">Sobre mí</a> | <a href="#intereses">Intereses</a> |
+      <a href="#habilidades">Habilidades</a> |
+      <a href="#presentacion">Presentación</a> |
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- SOBRE MI -->
+    <section id="sobremi">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy <strong>estudiante de Ingeniería en Sistemas</strong>. Me gustan la
+        tecnología, los videojuegos y aprender cosas nuevas. Soy una persona
+        <em>responsable</em> y <mark>siempre busco mejorar</mark>.
+      </p>
+    </section>
+
+    <!-- INTERESES -->
+    <section id="intereses">
+      <h2>Mis Intereses</h2>
+      <ul>
+        <li>Videojuegos</li>
+        <li>Programación</li>
+        <li>Ciberseguridad</li>
+        <li>Lectura</li>
+      </ul>
+    </section>
+
+    <!-- TABLA DE HABILIDADES -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>HTML5</td>
+            <td>Intermedio</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Básico</td>
+          </tr>
+          <tr>
+            <td>SQL</td>
+            <td>Básico</td>
+          </tr>
+        </tbody>
+
+        <tfoot>
+          <tr>
+            <td colspan="2">Aprendiendo cada día más.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- MULTIMEDIA -->
+    <section id="presentacion">
+      <h2>Mi Presentación</h2>
+
+      <p>Audio de ejemplo:</p>
+      <audio src="media/audio.mp3" controls></audio>
+
+      <p>Video de ejemplo:</p>
+      <video src="media/video.mp4" controls></video>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="contacto">
+      <h2>Formulario de Contacto</h2>
+
+      <form>
+        <label>Nombre:</label><br />
+        <input type="text" required /><br /><br />
+
+        <label>Correo:</label><br />
+        <input type="email" required /><br /><br />
+
+        <label>Edad:</label><br />
+        <input type="number" min="15" max="99" required /><br /><br />
+
+        <label>Género:</label><br />
+        <select required>
+          <option value="">Seleccione...</option>
+          <option>Masculino</option>
+          <option>Femenino</option>
+          <option>Otro</option></select
+        ><br /><br />
+
+        <label>Intereses:</label><br />
+        <input type="checkbox" /> Programación<br />
+        <input type="checkbox" /> Videojuegos<br />
+        <input type="checkbox" /> Tecnología<br /><br />
+
+        <label>Comentarios:</label><br />
+        <textarea rows="4" required></textarea><br /><br />
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+      <p>© 2025 Ricardo Litardo — Todos los derechos reservados</p>
+      <p>
+        Mis redes:
+        <a href="https://www.facebook.com/ricardo.litardosmith" target="_blank"
+          >Facebook</a
+        >
+        |
+        <a href="https://www.instagram.com/ricardlsx/?hl=es" target="_blank"
+          >Instagram</a
+        >
+        |
+        <a href="https://github.com/Richaaoo" target="_blank">GitHub</a>
+      </p>
+    </footer>
+  </body>
+</html>
